@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/timbercity-site/_next/static/chunks/2wt4r62xoc_7e.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-3xl px-5 py-20","children":[["$","h1",null,{"className":"mt-2 font-display text-4xl md:text-5xl font-extrabold uppercase tracking-tight","children":"Contactos"}],["$","p",null,{"className":"mt-8 text-steel","children":"Os contactos da empresa ainda não foram configurados."}],["$","$La",null,{"href":"/cotacao","className":"btn-primary mt-10","children":"Enviar pedido de cotação"}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"contactos","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contactos · Timbercity"}],["$","meta","1",{"name":"description","content":"Madeira, derivados, ferragens, vernizes, máquinas e acessórios para carpintaria, mobiliário e design de interiores em Moçambique."}],["$","link","2",{"rel":"icon","href":"/timbercity-site/logo.svg"}],["$","$L13","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"a":"$@15","u":"$@16","b":"vTFC-PRhwddnuOnCgNt8n"}
+d:null
+16:true
+8:300
+8:C
+15:0
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
